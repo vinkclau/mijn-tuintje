@@ -1,7 +1,7 @@
-<svg width="159" height="329" viewBox="0 0 159 329" fill="none" xmlns="http://www.w3.org/2000/svg">
-<ellipse cx="48.7841" cy="101.784" rx="48.7841" ry="47.5795" fill="#FF00E1"/>
-<rect x="42.1591" y="125.273" width="12.0455" height="134.909" fill="#FF00E1"/>
-<rect x="6.02273" y="163.818" width="84.3182" height="13.25" fill="#FF00E1"/>
-<rect x="13.25" y="280.39" width="41.8497" height="13.25" transform="rotate(-45.4899 13.25 280.39)" fill="#FF00E1"/>
-<rect width="41.8497" height="13.25" transform="matrix(-0.701034 -0.713127 -0.713127 0.701034 83.3552 280.39)" fill="#FF00E1"/>
+<svg width="142" height="341" viewBox="0 0 142 341" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="70.5682" cy="68.8257" rx="70.5682" ry="68.8257" fill="#FF00E1"/>
+<rect x="60.9848" y="102.803" width="17.4242" height="195.151" fill="#FF00E1"/>
+<rect x="8.71212" y="158.56" width="121.97" height="19.1667" fill="#FF00E1"/>
+<rect x="19.1667" y="327.186" width="60.5373" height="19.1667" transform="rotate(-45.4899 19.1667 327.186)" fill="#FF00E1"/>
+<rect width="60.5373" height="19.1667" transform="matrix(-0.701035 -0.713127 -0.713128 0.701034 120.577 327.186)" fill="#FF00E1"/>
 </svg>
