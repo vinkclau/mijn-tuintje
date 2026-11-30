@@ -40,7 +40,6 @@ html {
 img {
   display: block;
   margin: auto;
-  margin-bottom: 10px;
 }
 
 body {
@@ -73,6 +72,8 @@ footer {
 **************************/
 
 main {
+  font-family: "Josefin Sans";
+  text-align: center;
 }
 
 /**************************
