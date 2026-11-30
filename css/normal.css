@@ -38,8 +38,8 @@ html {
 }
 
 img {
-  display: block;
-  margin: auto;
+  width: 200px;
+  height: 420px;
 }
 
 body {
