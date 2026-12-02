@@ -15,7 +15,8 @@ In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn n
 
 **Maandag 30 november**
 
-
+Na het kort bespreken van de sprint planning zijn we begonnen met de les.
+In de uitleg ging het over de structuur van html, dit was voor mij de meest nuttige uitleg die we dit blok tot nu toe gehad hebben. 
 
 
 **Vrijdag 27 november**
@@ -23,7 +24,6 @@ In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn n
 Op deze dag hebben we de eerste tussentijdse beoordeling gehad, en onze eerste retrospect gemaakt. Voorafgaand aan het gesprek moest er een zelfreflectie ingevuld worden.
 
 Mijn feedback:
-
 
 Sprint 1:
 Je loopt er tegenaan dat je veel wilt, maar het lukt niet allemaal nu meteen.
@@ -39,6 +39,22 @@ Zorg ervoor dat je proces in je learning log goed navolgbaar is en je stappen vo
 
 Je resultaat is nu te minimaal om een voldoende te geven. Blijf je doelen klein houden en blijf gericht vragen stellen!
 
+Mijn zelfreflectie:
+
+<img width="500" height="400" alt="IMG_0665" src="https://github.com/user-attachments/assets/5760a7b0-d4d7-488e-9b90-fcccc70e6ff0" />
+
+
+Mijn retrospect:
+
+<img width="400" height="300" alt="IMG_0666" src="https://github.com/user-attachments/assets/dbbb7503-6b08-46ce-b38e-f777cffb9e21" />
+<img width="400" height="300" alt="IMG_0667" src="https://github.com/user-attachments/assets/613f2e8b-104e-47d3-8efe-daf73465dd88" />
+<img width="400" height="300" alt="IMG_0668" src="https://github.com/user-attachments/assets/eecc0710-8461-4d15-98b8-c4c14af0477e" />
+<img width="400" height="300" alt="IMG_0670" src="https://github.com/user-attachments/assets/8690c0b3-b9db-4245-b252-703f6cbe912d" />
+
+Van deze dag heb ik de volgende dingen geleerd/ dingen mee genomen voor de volgende sprint,
+- Dat ik moet blijven schetsen en uitwerken wat ik in mijn hoofd heb om mijn proces duidelijk te maken.
+- Op welke competenties ik me moet focussen (vooral prototypen en uitwerken).
+- Dat ik weer even alles bij elkaar moet rapen om gemotiveerd verder te kunnen gaan met sprint 2.
 
 
 
