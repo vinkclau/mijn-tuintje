@@ -1,3 +1,47 @@
+**Woensdag 2 december**
+
+Checkout:
+
+
+*1.Wat is een wireflow en wat heb je er aan?*
+
+Een Wireflow toont een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet, zoals een formulier versturen of met een carrousel verschillende plaatjes of producten bekijken.
+
+*2.Wat zijn dark UX patterns? Geef drie voorbeelden...*
+
+In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn nog maar 2 kamers beschikbaar!", geen duidelijke uitleg geven over cookies of ze moeten accepteren.
+
+
+
+**Maandag 30 november**
+
+
+
+
+**Vrijdag 27 november**
+
+Op deze dag hebben we de eerste tussentijdse beoordeling gehad, en onze eerste retrospect gemaakt. Voorafgaand aan het gesprek moest er een zelfreflectie ingevuld worden.
+
+Mijn feedback:
+
+
+Sprint 1:
+Je loopt er tegenaan dat je veel wilt, maar het lukt niet allemaal nu meteen.
+
+Je hebt wel ook dingen voor elkaar gekregen! de opzet van je podium staat, met personen die je kunt aanklikken. Deze doorklik gaat naar een specifiek moment in je danscarriere. Je vind het ook leuk om te doen!
+
+Responsive heb je nog niet veel laten zien. Werk adv schetsen je ideeën uit en toon deze in je log.
+
+Je code is nu nog te beperkt om echt te kunnen beoordelen. Custom fonts en light en dark is wel aanwezig.
+
+Wat ga je nu doen: De drie andere afbeeldingen, goed responsive vormgeven, een hoverstate maken, Content over jou passie voor dansen op de index.html zetten. 
+Zorg ervoor dat je proces in je learning log goed navolgbaar is en je stappen vooruit en leermomenten noteerd.
+
+Je resultaat is nu te minimaal om een voldoende te geven. Blijf je doelen klein houden en blijf gericht vragen stellen!
+
+
+
+
 **Woensdag 25 november - Lesdag 8**
 
 Op deze dag was ik om eerlijk te zijn niet erg aan het opletten... Ik heb mijn aandacht vooral bij mijn garden gehouden. De les ging over gestalt en ontwerp principes, en hiervan hebben we dingen moeten toepassen in opdracht 18, 19, 20 en 21.
