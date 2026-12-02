@@ -16,8 +16,8 @@ In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn n
 **Maandag 30 november**
 
 Na het kort bespreken van de sprint planning zijn we begonnen met de les.
-In de uitleg ging het over de structuur van html, dit was voor mij de meest nuttige uitleg die we dit blok tot nu toe gehad hebben. 
-
+In de uitleg ging het over de structuur van html, dit was voor mij de meest nuttige uitleg die we dit blok tot nu toe gehad hebben. Hier heb ik geleerd dat er een stuk minder html elementen zijn dan dat ik dacht, en welke je waarvoor kunt gebruiken. Dat h6 het hoogste heading element is vond ik ook wel nuttig om te weten.
+Het was erg prettig om een overzicht te zien van alle verschillende elementen.
 
 **Vrijdag 27 november**
 
