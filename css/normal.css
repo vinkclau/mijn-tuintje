@@ -22,9 +22,15 @@
 
 html {
   color-scheme: light dark;
+  --tekstkleur: light-dark(deeppink, white);
+}
 
-  --achtergrond: light-dark(pink, black);
-  --color: light-dark(lightyellow, indigo);
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
 }
 
 /**************************
@@ -37,18 +43,22 @@ html {
   box-sizing: border-box;
 }
 
-img {
-  width: 200px;
-  height: 420px;
-}
-
 body {
   font-family: "Comic Relief", system-ui;
-  background-image: radial-gradient(
-    circle at 50% 60%,
-    var(--achtergrond) 50%,
-    var(--color)
-  );
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Donkere modus */
+html:has([value="dark"]:checked) body {
+  background-image: url("../images/Podiumdark.png");
+}
+
+/* Lichte modus */
+html:has([value="light"]:checked) body {
+  background-image: url("../images/Podiumlight.png");
 }
 
 /**************************
