@@ -22,7 +22,7 @@
 
 html {
   color-scheme: light dark;
-  --tekstkleur: light-dark(deeppink, white);
+  --tekstkleur: light-dark(black, white);
 }
 
 html:has([value="light"]:checked) {
@@ -44,11 +44,27 @@ html:has([value="dark"]:checked) {
 }
 
 body {
-  font-family: "Comic Relief", system-ui;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   min-height: 100vh;
+  background-attachment: fixed;
+}
+
+ul {
+  list-style: none;
+  display: grid;
+  gap: 1em;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+
+  li {
+    a:first-of-type {
+      img {
+        background-color: transparent;
+      }
+    }
+  }
 }
 
 /* Donkere modus */

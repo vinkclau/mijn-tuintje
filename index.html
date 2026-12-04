@@ -24,12 +24,60 @@
     <main>
       <form>
         <label><input type="radio" name="theme" value="light" />☀️</label>
-        <label><input type="radio" name="theme" value="dark" />🌙</label>
+        <label
+          ><input type="radio" name="theme" value="dark" checked />🌙</label
+        >
       </form>
       <h2>
         Op deze pagina vertel ik over mijn verschillende ervaringen tijdens
         danswedstrijden.
       </h2>
+      <ul>
+        <li>
+          <a href="#">
+            <img
+              src="images/Beker.svg"
+              alt="beker"
+              width="500"
+              height="300"
+            /><br />
+            Nederlands kampioenschap
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              src="images/Bril.svg"
+              alt="bril"
+              width="500"
+              height="300"
+            /><br />
+            Eerste wedstrijd
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              src="images/Solo.svg"
+              alt="solo"
+              width="500"
+              height="300"
+            /><br />
+            Mijn solo
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <img
+              src="images/Discobal.svg"
+              alt="disco"
+              width="500"
+              height="300"
+            /><br />
+            Het podium gevoel
+          </a>
+        </li>
+      </ul>
       <form action="https://api.web3forms.com/submit" method="POST">
         <input
           type="hidden"
@@ -39,7 +87,7 @@
         <input type="text" name="name" required />
         <input type="email" name="email" required />
         <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
+        <button type="submit">Submit Form</button>
       </form>
     </main>
   </body>
