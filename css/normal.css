@@ -22,7 +22,7 @@
 
 html {
   color-scheme: light dark;
-  --tekstkleur: light-dark(black, white);
+  --tekstkleur: light-dark(rgb(0, 141, 173), white);
 }
 
 html:has([value="light"]:checked) {
@@ -65,6 +65,17 @@ ul {
       }
     }
   }
+}
+
+a {
+  color: var(--tekstkleur);
+}
+
+a:hover {
+  filter: drop-shadow(
+      0 0 8px light-dark(rgb(165, 230, 248), rgb(234, 144, 234))
+    )
+    drop-shadow(0 0 22px light-dark(rgb(165, 230, 248), rgb(234, 144, 234)));
 }
 
 /* Donkere modus */

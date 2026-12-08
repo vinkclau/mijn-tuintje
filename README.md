@@ -1,17 +1,29 @@
+**Maandag 7 december**
+
+Checkout:
+
+_1.Waar staat WCAG en A11y voor?_
+Web Content Accessibility Guidelines, Accessibility. De a en y zijn de eerste en laatste letter en 11 staat voor het aantal letters daartussen.
+
+_2.Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?_
+
+_3.Met welke beperking rekening houden vind je het meest lastig?_
+_Vind je dat je beperkt wordt in wat je kunt ontwerpen?_
+_Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?_
+
+**Vrijdag 4 december**
+
 **Woensdag 2 december**
 
 Checkout:
 
-
-*1.Wat is een wireflow en wat heb je er aan?*
+_1.Wat is een wireflow en wat heb je er aan?_
 
 Een Wireflow toont een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet, zoals een formulier versturen of met een carrousel verschillende plaatjes of producten bekijken.
 
-*2.Wat zijn dark UX patterns? Geef drie voorbeelden...*
+_2.Wat zijn dark UX patterns? Geef drie voorbeelden..._
 
 In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn nog maar 2 kamers beschikbaar!", geen duidelijke uitleg geven over cookies of ze moeten accepteren.
-
-
 
 **Maandag 30 november**
 
@@ -34,7 +46,7 @@ Responsive heb je nog niet veel laten zien. Werk adv schetsen je ideeën uit en 
 
 Je code is nu nog te beperkt om echt te kunnen beoordelen. Custom fonts en light en dark is wel aanwezig.
 
-Wat ga je nu doen: De drie andere afbeeldingen, goed responsive vormgeven, een hoverstate maken, Content over jou passie voor dansen op de index.html zetten. 
+Wat ga je nu doen: De drie andere afbeeldingen, goed responsive vormgeven, een hoverstate maken, Content over jou passie voor dansen op de index.html zetten.
 Zorg ervoor dat je proces in je learning log goed navolgbaar is en je stappen vooruit en leermomenten noteerd.
 
 Je resultaat is nu te minimaal om een voldoende te geven. Blijf je doelen klein houden en blijf gericht vragen stellen!
@@ -42,7 +54,6 @@ Je resultaat is nu te minimaal om een voldoende te geven. Blijf je doelen klein 
 Mijn zelfreflectie:
 
 <img width="500" height="400" alt="IMG_0665" src="https://github.com/user-attachments/assets/5760a7b0-d4d7-488e-9b90-fcccc70e6ff0" />
-
 
 Mijn retrospect:
 
@@ -52,11 +63,10 @@ Mijn retrospect:
 <img width="400" height="300" alt="IMG_0670" src="https://github.com/user-attachments/assets/8690c0b3-b9db-4245-b252-703f6cbe912d" />
 
 Van deze dag heb ik de volgende dingen geleerd/ dingen mee genomen voor de volgende sprint,
+
 - Dat ik moet blijven schetsen en uitwerken wat ik in mijn hoofd heb om mijn proces duidelijk te maken.
 - Op welke competenties ik me moet focussen (vooral prototypen en uitwerken).
 - Dat ik weer even alles bij elkaar moet rapen om gemotiveerd verder te kunnen gaan met sprint 2.
-
-
 
 **Woensdag 25 november - Lesdag 8**
 
@@ -69,19 +79,17 @@ Hiervan heb ik vooral geleerd dat als je nieuwe ideeën nodig hebt of een nieuwe
 
 Checkout:
 
-
-*1. Noem 3 Gestalt- of Design principes op en laat de ander uitleggen wat ze betekenen en doen.*
+_1. Noem 3 Gestalt- of Design principes op en laat de ander uitleggen wat ze betekenen en doen._
 Op dit moment kan ik dit niet samen doen, maar ik heb deze zelf beantwoord.
 Vergelijkbare vormen worden bij elkaar gegroepeerd - Similarity.
 Als vormen overlappen worden deze al snel als 1 vorm gezien - Continuation.
 Als veel objecten op een bepaalde manier bij elkaar staan worden ze als 1 vorm gezien - Good Figure.
 
-*2. Een grid biedt ruimte om te spelen (vrijheid), maar tegelijkertijd ook eenheid en structuur (vastigheid). Wat wordt hiermee bedoeld?*
+_2. Een grid biedt ruimte om te spelen (vrijheid), maar tegelijkertijd ook eenheid en structuur (vastigheid). Wat wordt hiermee bedoeld?_
 Je kunt zelf aangeven hoe je rijen en kolommen eruit zien, maar alles staat hier alsnog netjes in geordend.
 
-*3. Welk principe neem je mee in een laatste iteratie van je eigen Garden?*
+_3. Welk principe neem je mee in een laatste iteratie van je eigen Garden?_
 Scale, dit wil ik gaan gebruiken om belangrijkere gebeurtenissen uit te lichten op mijn pagina zodat die het meeste aandacht trekken.
-
 
 **Maandag 23 november - Lesdag 7**
 
@@ -97,17 +105,14 @@ Opdracht 16 en 17 hebben we niet echt in de les behandeld, we hebben vooral zelf
 
 Checkout:
 
-
-*1. Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?*
+_1. Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?_
 Een website is lelijk als de html code er niet voor zorgt dat alles goed is ingedeeld of als de website niet toegankelijk/ duidelijk is.
 
-*2. Vertel welke volgende stap je neemt om je website responsive te maken.*
+_2. Vertel welke volgende stap je neemt om je website responsive te maken._
 Door in html een grid te maken, en daar al mijn content in te zetten. Vervolgens de min en max width aangeven tot hoever de content op het beeld mag komen. Zo kan de website mee bewegen met alle scherm formaten.
 
-*3. Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?*
+_3. Kun je het ontwerp en de bouw van je eigen Garden (zo uit je hoofd) onderbouwen in Webby vocabulair?_
 Ik vrees dat ik dit nog niet kan….
-
-
 
 **Practicum Grid 101 + Media queries 101 (op school gevolgd) vrij 20 nov**
 
@@ -143,10 +148,8 @@ Hierna volgde het eerste voortgang gesprek, hier liet ik mijn visual research en
 
 Checkout:
 
-
-*Welke feedback heb je gehad?*
-Dat ik het niet te moeilijk voor mijzelf moet maken, en dat stilstaand beeld voor mijn website om mee te beginnen beter zou werken. 
-
+_Welke feedback heb je gehad?_
+Dat ik het niet te moeilijk voor mijzelf moet maken, en dat stilstaand beeld voor mijn website om mee te beginnen beter zou werken.
 
 **Practicum Mooie kleuren en gradients (op school gevolgd) woe 18 nov**
 
@@ -188,16 +191,14 @@ Mijn inzichten hieruit staan onder aan mijn micro bord.
 
 Checkout:
 
-
-*1. Leg uit waar het Visual Research in 3 stappen naartoe werkt.*
+_1. Leg uit waar het Visual Research in 3 stappen naartoe werkt._
 Je neemt beelden waar je inspiratie uit haalt, hier koppel je abstractere kunst en beelden aan, en uit die beelden haal je elementen die bij jouw sfeer passen die je kunt toepassen in je ontwerp
 
-*2. Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz).*
+_2. Vertel in 2 zinnen waar jouw Garden over gaat, en met welke content je dat gaat doen (beeld, tekst, sound, animatie enz)._
 Mijn garden gaat over mijn groei in wedstrijddans in de afgelopen 8 jaar. Ik laat zien hoe dit mij kracht geeft en wat het voor mij betekend, dit doormiddel van veel beeld en geluidsfragmenten.
 
-*3. Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken.*
+_3. Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren/ verder zou willen onderzoeken._
 Het idee dat ik mijn groei laat zien door afbeeldingen van mijzelf door de jaren heen laat zien op een podium setting, of dat ik door eerdere afbeeldingen laat zien hoe ik verder gegroeid ben en hoe dit mij kracht heeft gegeven.
-
 
 **Practicum Light & Dark (op school gevolgd) di 17 nov**
 
@@ -249,16 +250,14 @@ Graag wil ik geluid opnames gebruiken van momenten voordat ik het podium op ga. 
 
 Checkout:
 
-
-*1. Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.*
+_1. Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website._
 Een digital garden is een website die vaak gaat over iets wat voor jou belangrijk is. Ook is een belangrijk punt van een garden dat deze kan blijven groeien met nieuwe informatie.
 
-*2. Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.*
+_2. Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren._
 Een website moet adaptief zijn, dus zich aan passen aan meerdere formaten schermen. Interactie dmv buttons is erg belangrijk, dit is te zien aan of de button verschillende states heeft. En hierbij is toegankelijkheid ook van belang, zijn de knoppen bijvoorbeeld allemaal groot genoeg?
 
-*3. Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.*
+_3. Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma._
 Graag wil ik een omgeving creëren die gaat over een van de belangrijkste dingen voor mij, namelijk dansen. Hierbij wil ik gaan voor een hele interactieve website met veel afbeeldingen.
-
 
 **Vrijdag 13 november - Lesdag 3**
 
