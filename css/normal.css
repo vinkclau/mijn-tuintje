@@ -44,6 +44,7 @@ html:has([value="dark"]:checked) {
 }
 
 body {
+  background-image: url("../images/Podiumlight.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -86,6 +87,13 @@ html:has([value="dark"]:checked) body {
 /* Lichte modus */
 html:has([value="light"]:checked) body {
   background-image: url("../images/Podiumlight.png");
+}
+
+/* Auto */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image: url("../images/Podiumdark.png");
+  }
 }
 
 /**************************
