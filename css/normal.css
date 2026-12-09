@@ -197,6 +197,7 @@ textarea:valid:focus {
 
 button {
   background-color: var(--achtergrond);
+  padding: 1em;
 }
 
 form:valid button {
