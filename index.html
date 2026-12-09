@@ -22,9 +22,13 @@
     </header>
 
     <main>
-      <form>
-        <label><input type="radio" name="theme" value="light" />☀️</label>
-        <label><input type="radio" name="theme" value="dark" />🌙</label>
+      <form id="lightdark">
+        <label id="lightdark"
+          ><input type="radio" name="theme" value="light" />☀️</label
+        >
+        <label id="lightdark"
+          ><input type="radio" name="theme" value="dark" />🌙</label
+        >
       </form>
       <h2>
         Op deze pagina vertel ik over mijn verschillende ervaringen tijdens
@@ -76,16 +80,50 @@
           </a>
         </li>
       </ul>
-      <form action="https://api.web3forms.com/submit" method="POST">
+      <form
+        id="formulier"
+        action="https://api.web3forms.com/submit"
+        method="POST"
+      >
         <input
           type="hidden"
           name="access_key"
           value="f9d3667d-3f35-4d7a-9ff6-eb0ee5058103"
         />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit Form</button>
+        <fieldset>
+          <legend>Schrijf een berichtje</legend>
+        </fieldset>
+
+        <fieldset>
+          <label id="labelformulier"
+            >Jouw naam<input type="text" name="naam" required
+          /></label>
+        </fieldset>
+
+        <fieldset>
+          <label id="labelformulier"
+            >Jouw email<input type="email" name="mail" required
+          /></label>
+        </fieldset>
+
+        <fieldset>
+          <label id="labelformulier"
+            >Laat een berichtje achter<textarea
+              name="bericht"
+              required
+            ></textarea>
+          </label>
+        </fieldset>
+        <label id="labelformulierr">
+          <input type="checkbox" required />
+          Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook maar
+          wil voor welke prijs dan ook, voor altijd.
+        </label>
+        <label id="labelformulier">
+          <input type="checkbox" required />
+          Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+        </label>
+        <button type="submit">Verstuur</button>
       </form>
     </main>
   </body>

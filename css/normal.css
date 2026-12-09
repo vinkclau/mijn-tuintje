@@ -23,6 +23,12 @@
 html {
   color-scheme: light dark;
   --tekstkleur: light-dark(rgb(0, 141, 173), white);
+  --knopachtergrond: rgb(11, 19, 157);
+  --versturen: deeppink;
+  --achtergrond: rgb(122, 122, 255);
+  --highlight-valid: rgb(186, 1, 1);
+  --highlight-invalid: deeppink;
+  --formulier: rgb(174, 96, 176);
 }
 
 html:has([value="light"]:checked) {
@@ -56,8 +62,6 @@ ul {
   list-style: none;
   display: grid;
   gap: 1em;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
 
   li {
     a:first-of-type {
@@ -68,7 +72,7 @@ ul {
   }
 }
 
-a {
+@media a {
   color: var(--tekstkleur);
 }
 
@@ -106,13 +110,6 @@ header {
 }
 
 /**************************
-* MARK: Footer
-**************************/
-
-footer {
-}
-
-/**************************
 * MARK: Main
 **************************/
 
@@ -122,5 +119,101 @@ main {
 }
 
 /**************************
+* MARK: Formulier
+**************************/
+
+#formulier {
+  max-width: 30em;
+  background-color: var(--formulier);
+  border-radius: 40px;
+  margin-top: 20em;
+  margin-left: 38em;
+}
+
+#labelformulier {
+  display: grid;
+}
+
+#labelformulier:has(input[type="checkbox"]) {
+  display: flex;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+  background-color: antiquewhite;
+}
+
+input,
+textarea {
+  font-family: "Josefin Sans";
+  color: black;
+  background-color: antiquewhite;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  margin-block-end: 1em;
+}
+
+legend {
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.2em solid rgb(255, 255, 255);
+  outline-offset: 0.2em;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+button {
+  background-color: var(--achtergrond);
+}
+
+form:valid button {
+  background-color: var(--versturen);
+}
+
+/**************************
+* MARK: Footer
+**************************/
+
+footer {
+}
+
+/**************************
 * MARK: Section ...
 **************************/
+
+::selection {
+  background-color: pink;
+}
