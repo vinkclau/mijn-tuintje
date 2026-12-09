@@ -16,6 +16,10 @@
   font-style: normal;
 }
 
+
+
+
+
 /**************************
 * MARK: Custom properties
 **************************/
@@ -39,6 +43,10 @@ html:has([value="dark"]:checked) {
   color-scheme: dark;
 }
 
+
+
+
+
 /**************************
 * MARK: Algemene Styling
 **************************/
@@ -47,7 +55,26 @@ html:has([value="dark"]:checked) {
 *::after,
 *::before {
   box-sizing: border-box;
+
+  /* border: solid 1px hotpink; */
 }
+
+img {
+  max-width: 100%;
+}
+
+
+::selection {
+  background-color: pink;
+}
+
+
+
+
+/**************************
+* MARK: Wrappers
+**************************/
+
 
 body {
   background-image: url("../images/Podiumlight.png");
@@ -56,32 +83,13 @@ body {
   background-repeat: no-repeat;
   min-height: 100vh;
   background-attachment: fixed;
-}
 
-ul {
-  list-style: none;
   display: grid;
-  gap: 1em;
+  grid-template-rows: max-content minmax(calc(100vh - 5em), 1fr);
 
-  li {
-    a:first-of-type {
-      img {
-        background-color: transparent;
-      }
-    }
-  }
+  margin: 0;
 }
 
-@media a {
-  color: var(--tekstkleur);
-}
-
-a:hover {
-  filter: drop-shadow(
-      0 0 8px light-dark(rgb(165, 230, 248), rgb(234, 144, 234))
-    )
-    drop-shadow(0 0 22px light-dark(rgb(165, 230, 248), rgb(234, 144, 234)));
-}
 
 /* Donkere modus */
 html:has([value="dark"]:checked) body {
@@ -100,14 +108,40 @@ html:has([value="light"]:checked) body {
   }
 }
 
+
+
+
+
 /**************************
 * MARK: Header
 **************************/
 
 header {
   font-family: "Josefin Sans";
+  font-size: large;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  min-height: 10em;
 }
+
+/**************************
+* MARK: Light dark form
+**************************/
+
+#lightdark {
+position: fixed;
+gap: 1rem;
+z-index: 10;
+top: 0em;
+right: 0em;
+padding: 2em;
+
+}
+
+
+
 
 /**************************
 * MARK: Main
@@ -116,18 +150,67 @@ header {
 main {
   font-family: "Josefin Sans";
   text-align: center;
+
+  min-height: calc(100vh - 10em);
+
+  display: grid;
+  grid-template-rows: max-content minmax(48em, 1fr) max-content;
 }
 
+
+
 /**************************
-* MARK: Formulier
+* MARK: Hoofdlijst
+**************************/
+ul {
+  align-self: center;
+
+  list-style: none;
+  display: grid;
+  gap: 1em;
+  padding: 0;
+
+  @media (width > 50em) {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+  @media (width > 90em) {
+    /* grid-template-columns: 22em 22em 22em 22em; */
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  /* ITEM */
+
+
+  /* LINK */
+
+  a:hover {
+    filter: drop-shadow(
+        0 0 8px light-dark(rgb(165, 230, 248), rgb(234, 144, 234))
+      )
+      drop-shadow(0 0 22px light-dark(rgb(165, 230, 248), rgb(234, 144, 234)));
+  }
+
+  /* IMAGE */
+  /* img {
+    background-color: transparent;
+  } */
+}
+
+
+
+/**************************
+* MARK: Contact formulier
 **************************/
 
 #formulier {
   max-width: 30em;
   background-color: var(--formulier);
   border-radius: 40px;
-  margin-top: 20em;
-  margin-left: 38em;
+  /* margin-top: 20em; */
+  /* margin-left: 38em; */
 }
 
 #labelformulier {
@@ -204,17 +287,24 @@ form:valid button {
   background-color: var(--versturen);
 }
 
+
+
+
+
 /**************************
 * MARK: Footer
 **************************/
 
 footer {
+
 }
+
+
+
+
 
 /**************************
 * MARK: Section ...
 **************************/
 
-::selection {
-  background-color: pink;
-}
+
