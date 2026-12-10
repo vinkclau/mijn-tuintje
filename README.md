@@ -1,4 +1,27 @@
+**Woensdag 9 december**
+
+
+Vandaag hebben we eerst kort herhaald wat er ook alweer allemaal in de website verwerkt moet worden, en vervolgens kregen we nog een paar handige tips en tricks. Hiervan heb ik in css ::section toegevoegd, om het vakje wat je ziet als je tekst op mijn website selecteert roze te maken.
+
+Deze dag heb ik mijn formulier goed vorm gegeven, en heb ik
+
+
+**Dinsdag 8 december - practicum (op school gevolgd)**
+
+Dit practicum over toegankelijkheid heeft mij geleerd welke elementen je moet gebruiken op je website om deze goed toegankelijk te maken. Door bijvoorbeeld van het menu een nav te maken kunnen mensen hier met een toetsenbord doorheen gaan.
+
+img
+
+
 **Maandag 7 december**
+
+
+De tweede bi-weekly geek ging over de web en de wet. De volgende vraag hebben wij in ons groepje behandeld:
+
+img
+
+Hierna hebben aan de hand van uitleg 3 testen gedaan: de screenreader, toetsenbord bediening en de vragenlijst. Hiermee hebben we getest of onze website al toegankelijk was ja of nee.
+
 
 Checkout:
 
@@ -11,9 +34,31 @@ _3.Met welke beperking rekening houden vind je het meest lastig?_
 _Vind je dat je beperkt wordt in wat je kunt ontwerpen?_
 _Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?_
 
+
+
 **Vrijdag 4 december**
+Practicum (op school)
+
+img
+
+
+
+Checkout:
+
+*1.Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?*
+
+
+*2.Welke dingen vielen je op?*
+
+
+
+*3.Welke feedback heb je ontvangen tijdens het gesprek met je docenten?*
+Als feedback kreeg ik dat mijn website interessanter zou kunnen maken door mijn afbeeldingen anders te positioneren. Het poppetje zou in het midden komen en zou de beker en zonnenbril vasthouden, de discobal zou bovenin hangen. Ik heb aangegeven dat ik dit een nogal intimiderende stap vind, en dat ik dit misschien in de volgende sprint kan proberen. Maar eerst wilde ik graag uitwerken wat ik zelf had bedacht.
+
 
 **Woensdag 2 december**
+
+
 
 Checkout:
 
@@ -25,11 +70,32 @@ _2.Wat zijn dark UX patterns? Geef drie voorbeelden..._
 
 In moeten loggen om een product te kopen, adverteren met bijvoorbeeld "er zijn nog maar 2 kamers beschikbaar!", geen duidelijke uitleg geven over cookies of ze moeten accepteren.
 
+
+**Dinsdag 1 december**
+
+Het practicum formulieren heb ik gemaakt, hiervan heb ik geleerd hoe je html schrijft voor een formulier en wat verschillende css mogelijkheden zijn om het formulier vorm te geven.
+
+
+Afb.
+
+
 **Maandag 30 november**
+
 
 Na het kort bespreken van de sprint planning zijn we begonnen met de les.
 In de uitleg ging het over de structuur van html, dit was voor mij de meest nuttige uitleg die we dit blok tot nu toe gehad hebben. Hier heb ik geleerd dat er een stuk minder html elementen zijn dan dat ik dacht, en welke je waarvoor kunt gebruiken. Dat h6 het hoogste heading element is vond ik ook wel nuttig om te weten.
 Het was erg prettig om een overzicht te zien van alle verschillende elementen.
+
+
+Checkout:
+
+*1.Wat zijn HTML landmark role elements?*
+Deze elementen zorgen voor de sturctuur van je html pagina, deze worden ook herkend door screenreaders.
+*2.Wat zijn heading elementen en hoe horen deze 'genest' te worden?*
+Die elementen geven de titel en subkopjes aan, ze moeten op de juiste volgorde staan en gaat tot h6.
+*3.Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.*
+Ik accepteer vaak alles, tenzij het een website is die ik niet ken of niet vertoruw. Ik denk niet dat dit gaat veranderen.
+
 
 **Vrijdag 27 november**
 
