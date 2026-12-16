@@ -6,5 +6,6 @@
 /* MARK: items */
 body{
   font-family: 'Seraphs';
+  display: grid;
 }
 
