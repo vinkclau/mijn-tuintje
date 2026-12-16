@@ -26,7 +26,7 @@
 
 html {
   color-scheme: light dark;
-  --tekstkleur: light-dark(rgb(0, 141, 173), white);
+  --tekstkleur: light-dark(rgb(209, 247, 255), white);
   --knopachtergrond: rgb(11, 19, 157);
   --versturen: deeppink;
   --achtergrond: rgb(122, 122, 255);
