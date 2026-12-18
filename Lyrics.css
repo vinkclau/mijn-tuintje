@@ -1,12 +1,17 @@
 /* MARK: fonts */
 @font-face {
   font-family: 'Seraphs';
-  src: url('font/SeraphsVF.woff2') format('woff2'), /* Modern Browsers */
+  src: url('../fonts/SeraphsVF.woff2') format('woff2'), /* Modern Browsers */
 }
 /* MARK: items */
 body{
   font-family: 'Seraphs';
   display: grid;
+  background-image:linear-gradient(
+      90deg in hsl,
+      rgb(255, 244, 179),
+      rgb(40, 8, 41)
+    )
 }
 
 h1 {
@@ -14,6 +19,13 @@ h1 {
 
 }
 
+
 span {
   font-weight: bold;
+  font-size: small;
+}
+
+p {
+  font-weight: bolder;
+  font-size: x-large;
 }
