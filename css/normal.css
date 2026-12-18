@@ -162,6 +162,17 @@ main {
 /**************************
 * MARK: Hoofdlijst
 **************************/
+ol {
+  list-style: none;
+  position: fixed;
+  gap: 1rem;
+  z-index: 10;
+  top: 2em;
+  right: 0em;
+  padding: 2em;
+  color: hotpink;
+}
+
 ul {
   align-self: center;
 
